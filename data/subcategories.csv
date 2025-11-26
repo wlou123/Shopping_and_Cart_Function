@@ -1,0 +1,6 @@
+subcategory_id,subcategory_name,category_id
+sub_001,Smartphones,cat_001
+sub_002,Laptops,cat_001
+sub_003,Headphones,cat_001
+sub_004,T-Shirts,cat_002
+sub_005,Shoes,cat_002
